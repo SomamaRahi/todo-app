@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<link href="./dist/output.css" rel="stylesheet">
+</head>
+<body class="p-6">
+
+  <ul role="list" id="peopleList"></ul>
+
+	<script>
+	  const people = [
+	    { name: "Leslie Alexander", email: "leslie@example.com", imageUrl: "https://i.pravatar.cc/100?img=1" },
+	    { name: "Michael Foster", email: "michael@example.com", imageUrl: "https://i.pravatar.cc/100?img=2" }
+	  ];
+
+	  document.getElementById("peopleList").innerHTML = people.map(person => `
+	    <li class="flex py-4 first:pt-0 last:pb-0">
+	      <img class="h-10 w-10 rounded-full" src="${person.imageUrl}" alt="">
+	      <div class="ml-3 overflow-hidden">
+	        <p class="text-sm font-medium text-gray-900">${person.name}</p>
+	        <p class="truncate text-sm text-gray-500">${person.email}</p>
+	      </div>
+	    </li>
+	  `).join("");
+</script>
+</body>
+</html>

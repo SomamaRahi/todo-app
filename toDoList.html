@@ -1,0 +1,44 @@
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToDo List</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="./dist/output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+  <main class="mx-auto max-w-7xl px-4 py-12">
+    <div class="flex justify-center">
+      <div class="w-full md:w-2/3 lg:w-5/12">
+
+        <div class="card">
+          <div class="card-header">
+            <h1 class="text-2xl font-medium">ToDo List</h1>
+          </div>
+
+          <form id="task-form" class="p-4">
+            <label for="taskInput" class="sr-only">Task</label>
+            <input id="taskInput" name="task" type="text"
+                   class="input mb-4" placeholder="Enter task"
+                   autocomplete="off" required>
+            <div class="form-actions">
+              <button type="button" id="saveBtn" class="btn-secondary" disabled>Save</button>
+              <button type="submit" id="createBtn" class="btn-primary">Create</button>
+            </div>
+          </form>
+
+          <ul id="taskList-ele" class="divide-y divide-gray-200 border-t border-gray-200">
+           
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>
